@@ -1,0 +1,134 @@
+
+.plumbing-banner {
+  width: 100%;
+  height: 60vh;
+  background-image: url("plumbing.jpg");
+  background-size: cover;      /* fills screen, no gaps */
+  background-position: center; /* keeps focus centered */
+  background-repeat: no-repeat;
+}
+
+.welcome-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-100%, -80%);
+  color: #53629E;
+  font-family: monospace;
+  font-size: 48px;
+}
+
+button {
+  align-items: center;
+  background: #fff;
+  border: 2px solid #473472;
+  border-radius: 20px;
+  box-shadow: rgba(151, 65, 252, 0.2) 0 15px 30px -5px;
+  box-sizing: border-box;
+  color: #473472;
+  display: flex;
+  font-family: monospace;
+  font-size: 18px;
+  justify-content: center;
+  line-height: 1em;
+  max-width: 100%;
+  min-width: 140px;
+  padding: 3px;
+  text-decoration: none;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: all .3s;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  padding: 20px 120px;
+  margin-left: 200px;
+}
+
+button:hover {
+  scale: 0.95
+}
+
+button:active {
+  scale: 0.9
+}
+
+.text2 {
+  color: #473472;
+  font-family: monospace;
+  font-size: 24px;
+  margin-left: 120px;
+}
+
+.container {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+
+.content {
+  margin-top: 50px;
+  width: 30%;
+  font-family: monospace;
+  font-size: 24px;
+  background-color: #87BAC3;
+  color: white;
+  padding: 20px;
+  height: 600px;
+  margin-left: -10px;
+  border-radius: 10px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+/* Slideshow container */
+.slideshow {
+  width: 600px;
+  height: 400px;
+  overflow: hidden;
+  position: relative;
+  margin: 150px auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+/* Slides wrapper */
+.slides {
+  display: flex;
+  width: 500%; /* 5 images total */
+  height: 100%;
+  animation: slide 12s infinite;
+}
+
+/* Each slide */
+.slides img {
+  width: 20%; /* 100% / 5 images */
+  height: 100%;
+  object-fit: cover; /* keep uniform size, crop if needed */
+}
+
+/* Slide animation */
+@keyframes slide {
+  0%   { transform: translateX(0%); }
+  20%  { transform: translateX(0%); }
+  25%  { transform: translateX(-20%); }
+  45%  { transform: translateX(-20%); }
+  50%  { transform: translateX(-40%); }
+  70%  { transform: translateX(-40%); }
+  75%  { transform: translateX(-60%); }
+  95%  { transform: translateX(-60%); }
+  100% { transform: translateX(-80%); }
+}
+
+footer {
+  background-color: #D6F4ED;
+  color: Black;
+  text-align: center;
+  padding: 20px;
+  width: 100%;
+  font-size: large;
+  font-family: monospace;
+  bottom: 0;
+}
